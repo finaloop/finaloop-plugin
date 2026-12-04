@@ -1,8 +1,10 @@
 # Finaloop plugin
 
-Connect 1,000+ sources — Shopify, Amazon, Stripe, Meta, Google, banks, payroll, inventory — and run your business from a conversation with your AI assistant on accrual-grade accounting data. Ask anything: sales and profits, blended ROAS, true SKU margin, cash runway, anomalies. Build dashboards and schedule reports in plain English.
+Finaloop is an accounting and inventory service for consumer brands that sell through ecommerce, retail and wholesale. Your books run in real time and are closed every month. Your inventory is tracked across every sales channel and warehouse, from Shopify, Amazon, Walmart and TikTok Shop to big-box retail and EDI orders. Everything is reconciled order by order, so the numbers are ones you can trust.
 
-Every answer is reconciled to the penny — numbers you can defend in a board meeting.
+With the Finaloop connector, you can ask your AI assistant plain questions and get answers based on those reconciled books. Which SKUs and channels actually make money, online and in retail? Are your ads paying off once fees, refunds and costs are counted? How are your customers behaving over time? You’ll see profitability, ad performance, customer lifetime value and inventory side by side, with no exports or spreadsheets to stitch together.
+
+The connector understands how DTC businesses work. It knows the difference between gross sales and what actually hits the bank, and between platform-reported ROAS and your true blended return, so you get the right answer the first time.
 
 ## Install
 
